@@ -1,98 +1,45 @@
+Dałbym **grywalne CV na górze**, pod nim doświadczenie i umiejętności, a na końcu **Contact me via LinkedIn**. Poniżej cały `README.md` do wklejenia. Do podmiany są tylko dwa adresy GitHub Pages.
+
+```markdown
 # Adrian Kananowicz
 
-**Game QA Tester · QA Engineer**  
-Poznań, Poland · [LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)
+**Game QA Tester · Software QA Engineer · 5+ years in QA**
 
-## About me
+## Play my CV
 
-QA Engineer with over five years of experience testing games and software. I’ve tested games on PC, consoles, mobile devices, in VR and in browsers, as well as web and mobile applications. My work includes functional, regression, smoke, exploratory and gameplay testing, build validation, bug reporting and fix verification.
+Explore a pixel-art dungeon as pixel Adrian. Walk up to one of eight boards to read about my QA experience, skills and projects, or open the full CV from the main screen.
 
-I hold the ISTQB CTFL 4.0 certification, passed the WCAG 2.1 exam and have C1 English. I’m available for full-time QA work.
+- **[Interactive Resume · English](LINK_DO_ANGIELSKIEJ_GRY)**
+- **[Interactive CV · Polski](LINK_DO_POLSKIEJ_GRY)**
 
 ## Game QA experience
 
-### QA Engineer · Robot Gentleman
-**Poznań · Mar 2023 – Jun 2024**
+- **Robot Gentleman · QA Engineer** — Validated builds, ran functional, regression and UX tests, and verified post-release fixes. Wrote test plans and cases and investigated bugs with programmers and designers.
+- **Scalo · QA Specialist** — Tested browser games on Facebook for Playtika. Performed manual and exploratory testing, designed test cases and tested APIs in Postman.
+- **TransPerfect · QA Tester** — Tested mobile games and web and mobile applications. Reported and verified bugs and helped onboard new team members.
+- **Lionbridge · QA Tester** — Reported **over 500 bugs**, including critical issues, while testing games on PC, PlayStation, Xbox DevKit and VR. Credited in *Bleeding Edge* and *Battletoads* (2020).
+- **Testronic · QA Tester** — Tested games and applications across PC, mobile, consoles and VR. Reported functional and gameplay bugs and performed accessibility checks for players with colour vision deficiencies.
 
-- Ran functional, regression and UX tests, validated builds and verified post-release fixes.
-- Designed test plans, scenarios and test cases.
-- Investigated bugs with programmers and designers and provided customer support.
+## Software QA experience
 
-### QA Specialist · Scalo
-**Warsaw · Apr 2022 – Sep 2022 · Projects: Playtika, Asseco**
+**Egnyte Poland · QA Engineer**  
+Tested enterprise SaaS, web and mobile applications, APIs, integrations and data migrations. Used Postman, SQL and Chrome DevTools for testing and diagnostics. Verified IAM/RBAC permissions, tested FedRAMP compliance workflows based on NIST controls, and validated Copilot features and integrations with Microsoft Office, Google Workspace, AutoCAD and Adobe.
 
-- Tested browser games on Facebook for Playtika.
-- Performed manual and exploratory testing, designed test cases and tested APIs in Postman.
+## Projects
 
-### QA Tester · TransPerfect
-**Warsaw · Feb 2021 – Dec 2021**
+- **SpaceTech · Co-founder, 9th PFR School of Pioneers** — Co-developing an MVP in a multidisciplinary team. Interviewed and surveyed potential customers to validate product assumptions. Selected as one of 50 programme participants.
+- **Mobile AR application · Personal project** — Developed and tested a mobile AR application in Unity and C# with the help of AI tools.
 
-- Tested mobile games and web and mobile applications.
-- Identified, reported and verified bugs, including issues raised by stakeholders.
-- Improved collaboration between QA and developers and helped onboard new team members.
+## Skills and certifications
 
-### QA Tester · Lionbridge
-**Warsaw · Nov 2019 – Sep 2020**
+- **Testing:** Functional, regression, smoke, exploratory, gameplay, UX and accessibility testing.
+- **QA documentation:** Bug reproduction and reporting, fix verification, test plans, scenarios and test cases.
+- **Tools:** Jira, TestRail, Zephyr, Azure DevOps, Postman, SQL, Chrome DevTools and Git.
+- **Certifications and training:** ISTQB CTFL 4.0, 160 hours of web accessibility auditing training, passed the WCAG 2.1 exam, and Postman API Fundamentals Student Expert.
+- **Currently learning:** Test automation with Playwright in Java and TypeScript.
+- **Languages:** English C1, German A1.
 
-- Performed exploratory testing, smoke testing and retesting on PC, PlayStation, Xbox DevKit and VR.
-- Reported **over 500 bugs**, including critical issues.
-- Credited in *Bleeding Edge* and *Battletoads* (2020).
+## Contact
 
-### QA Tester · Testronic
-**Warsaw · Oct 2017 – Aug 2018**
-
-- Tested games and applications on PC, mobile devices, consoles and in VR. Reported functional and gameplay bugs.
-- Ran accessibility checks, including tests for players with colour vision deficiencies.
-
-## Other professional experience
-
-### Co-founder · SpaceTech, 9th PFR School of Pioneers
-**Poland and Turin, Italy · May 2026 – present**
-
-- Co-developing a SpaceTech MVP in a multidisciplinary team, from concept to the first product version.
-- Interviewed and surveyed potential customers to identify needs and validate product assumptions.
-- Attended workshops in Warsaw and Turin. Selected as one of 50 programme participants.
-
-### QA Engineer · Egnyte Poland
-**Poznań · Jan 2025 – Dec 2025**
-
-- Tested enterprise SaaS and cloud products, web and mobile applications, APIs, integrations and data migrations.
-- Used Chrome DevTools for diagnostics, tested APIs in Postman and verified data with SQL.
-- Validated AI/Copilot features and integrations with Microsoft Office, Google Workspace, AutoCAD and Adobe.
-- Verified IAM/RBAC permissions and tested FedRAMP compliance workflows based on NIST controls.
-
-### Assistant Project Manager · CKTiS S.A. (Orlen Refinery)
-**Płock · Sep 2016 – Sep 2017**
-
-- Helped coordinate work and manage documentation workflows.
-- Monitored quality and deadlines and supported industrial turbine installation using 2D and 3D technical documentation.
-
-## Technical skills
-
-- **Testing:** Functional, regression, smoke, exploratory, gameplay, UX, accessibility, performance and load testing.
-- **QA documentation:** Bug reporting and reproduction, fix verification, test plans, scenarios and test cases.
-- **Platforms:** PC, PlayStation, Xbox DevKit, Nintendo, VR (PSVR, PSVR2, Oculus), web, Android, iOS and Kindle.
-- **Tools:** Postman, SQL, Chrome DevTools, mitmproxy, Jira, TestRail, Zephyr, Azure DevOps, Confluence, Git, Bitbucket, Jenkins and Docker.
-- **Automation and AI:** Learning test automation with Playwright in Java and TypeScript. Experience validating Copilot features and using ChatGPT, Gemini and Claude Sonnet. Personal Unity and C# projects with AI assistance.
-
-## Personal project
-
-**Mobile AR application in Unity**  
-Developed and tested a mobile AR application in Unity and C# with the help of AI tools.
-
-## Certifications and professional development
-
-- **ISTQB CTFL 4.0** · Certified Tester, Foundation Level · SJSI · Dec 2024
-- **Web Accessibility Auditing** · Certes · 160 hours · Feb–Jun 2026 · Passed the WCAG 2.1 exam
-- **Skills of Tomorrow: AI** · Google and SGH · Jun 2026
-- **9th PFR School of Pioneers** · Selected as one of 50 participants · May–Dec 2026
-- **HackNation** · Participated in hackathons in Bydgoszcz · Dec 2025 and Nov 2026
-- **Postman API Fundamentals Student Expert** · Dec 2025
-- **Postman Academy** · API Beginner, API Testing and API Prototyping · Dec 2025
-- **Data Encryption** · CYRUS · Jan 2026
-- **AI in Business and Everyday Life** · Digital University Foundation, a Microsoft partner · Dec 2025
-- **AI Basics: Improve Your Productivity at Work** · PFR · Dec 2025
-
-- **Languages:** English C1, German A1
-- **Driving licence:** Category B
-- **Education:** Landscape Architecture Technical School, Leokadia Bergerowa Agricultural School Complex, Płock · 2011–2015
+**[Contact me via LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)**
+```
