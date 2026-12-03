@@ -1,6 +1,3 @@
-Dałbym **grywalne CV na górze**, pod nim doświadczenie i umiejętności, a na końcu **Contact me via LinkedIn**. Poniżej cały `README.md` do wklejenia. Do podmiany są tylko dwa adresy GitHub Pages.
-
-```markdown
 # Adrian Kananowicz
 
 **Game QA Tester · Software QA Engineer · 5+ years in QA**
@@ -42,4 +39,3 @@ Tested enterprise SaaS, web and mobile applications, APIs, integrations and data
 ## Contact
 
 **[Contact me via LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)**
-```
