@@ -6,8 +6,8 @@
 
 Explore a pixel-art dungeon as pixel Adrian. Walk up to one of eight boards to read about my QA experience, skills and projects, or open the full CV from the main screen.
 
-- **CV_GAME_EN** · (https://github.com/LuckyR4V3N/CV-Game/blob/main/CV_GAME_EN.html)
-- **CV_GAME_PL** · (https://github.com/LuckyR4V3N/CV-Game/blob/main/CV%20GAME_PL.html)
+- **[CV_GAME_EN](https://luckyr4v3n.github.io/CV-Game/CV_GAME_EN.html)**
+- **[CV_GAME_PL](https://luckyr4v3n.github.io/CV-Game/CV%20GAME_PL.html)**
 
 ## Game QA experience
 
