@@ -11,11 +11,11 @@ Explore a pixel-art dungeon as pixel Adrian. Walk up to one of eight boards to r
 
 ## Game QA experience
 
-- **Robot Gentleman · QA Engineer** — Validated builds, ran functional, regression and UX tests, and verified post-release fixes. Wrote test plans and cases and investigated bugs with programmers and designers.
-- **Scalo · QA Specialist** — Tested browser games on Facebook for Playtika. Performed manual and exploratory testing, designed test cases and tested APIs in Postman.
-- **TransPerfect · QA Tester** — Tested mobile games and web and mobile applications. Reported and verified bugs and helped onboard new team members.
-- **Lionbridge · QA Tester** — Reported **over 500 bugs**, including critical issues, while testing games on PC, PlayStation, Xbox DevKit and VR. Credited in *Bleeding Edge* and *Battletoads* (2020).
-- **Testronic · QA Tester** — Tested games and applications across PC, mobile, consoles and VR. Reported functional and gameplay bugs and performed accessibility checks for players with colour vision deficiencies.
+- **Robot Gentleman · QA Engineer** - Validated builds, ran functional, regression and UX tests, and verified post-release fixes. Wrote test plans and cases and investigated bugs with programmers and designers.
+- **Scalo · QA Specialist** - Tested browser games on Facebook for Playtika. Performed manual and exploratory testing, designed test cases and tested APIs in Postman.
+- **TransPerfect · QA Tester** - Tested mobile games and web and mobile applications. Reported and verified bugs and helped onboard new team members.
+- **Lionbridge · QA Tester** - Reported **over 500 bugs**, including critical issues, while testing games on PC, PlayStation, Xbox DevKit and VR. Credited in *Bleeding Edge* and *Battletoads* (2020).
+- **Testronic · QA Tester** - Tested games and applications across PC, mobile, consoles and VR. Reported functional and gameplay bugs and performed accessibility checks for players with colour vision deficiencies.
 
 ## Software QA experience
 
@@ -24,8 +24,8 @@ Tested enterprise SaaS, web and mobile applications, APIs, integrations and data
 
 ## Projects
 
-- **SpaceTech · Co-founder, 9th PFR School of Pioneers** — Co-developing an MVP in a multidisciplinary team. Interviewed and surveyed potential customers to validate product assumptions. Selected as one of 50 programme participants.
-- **Mobile AR application · Personal project** — Developed and tested a mobile AR application in Unity and C# with the help of AI tools.
+- **SpaceTech · Co-founder, 9th PFR School of Pioneers** - Co-developing an MVP in a multidisciplinary team. Interviewed and surveyed potential customers to validate product assumptions. Selected as one of 50 programme participants.
+- **Mobile AR application · Personal project** - Developed and tested a mobile AR application in Unity and C# with the help of AI tools.
 
 ## Skills and certifications
 
